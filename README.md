@@ -1,19 +1,21 @@
 # BiteWise
 
-An Indian-first, responsive Grade 11 AI capstone prototype for personalised, educational nutrition ideas. It supports ages **15–80**, includes Indian and Western meal ideas, Indian compound meals, local substitutions and preferences, and is intentionally cautious about health claims.
+An Indian-first, responsive educational nutrition website for personalised meal ideas. It supports ages **15–80**, includes Indian and Western meal ideas, regional choices, local substitutions and preferences, and is intentionally cautious about health claims.
 
 ## Run it
 
 Open `index.html` in a modern web browser. No installation or server is needed. The profile stays only in the current browser session and is passed to the spacious `results.html` dashboard through session storage.
 
-## What the prototype does
+## What BiteWise does
 
 1. Collects age (required), region, optional height/weight, diet pattern, activity, cooking access, budget, allergies/restrictions, foods enjoyed and a general goal.
 2. Filters a small set of meal-building ideas by diet and basic allergy wording (e.g. peanut/lactose).
 3. Gives regional, seasonal, value-oriented substitution prompts intended to support food diversity and reduced waste.
 4. Blocks calorie targets and weight-loss recommendations for everyone; it explicitly adds an extra no-diet/no-body-size safeguard for ages 15–17.
+5. Uses serving-appropriate controls (for example, bowls, pieces, wraps, slices and millilitres) rather than treating every food as grams.
+6. Lets a user compare recognised planned foods with their selected BiteWise ideas, then create a household-scaled shopping list.
 
-It is a rules-based prototype, not a clinical AI system. A production version can use a transparent ranking model, but should retain hard safety rules and a dietitian review pathway.
+It is a rules-based educational nutrition website, not a clinical system. Daily-reference progress is shown only for adults and is a general planning reference, not a personal target.
 
 ## Data design and honesty
 
